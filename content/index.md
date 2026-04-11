@@ -1,5 +1,5 @@
 ---
-title: Welcome to Quartz
+title: Lancer rpg wiki
 ---
 
 This is a blank Quartz installation.
