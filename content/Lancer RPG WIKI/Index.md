@@ -6,6 +6,8 @@ longform:
   sceneFolder: /
   scenes:
     - Introdução
+    - Nações
+    - - Bravalia
   sceneTemplate: templates/base template.md
   ignoredFiles: []
 ---
